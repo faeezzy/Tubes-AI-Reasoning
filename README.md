@@ -92,7 +92,7 @@ Format: `IF IPK = i AND Penghasilan = g THEN NK = k`
 4. **Ranking**: urut berdasarkan skor terbesar, ambil 10 teratas.
 
 ## Contoh Output Terminal
-
+```
 ==================================================================
 Rank ID       IPK  Penghasilan (jt)        Skor
 ------------------------------------------------------------------
@@ -107,6 +107,8 @@ Rank ID       IPK  Penghasilan (jt)        Skor
 9    M06     3.57               3.7     71.9735
 10   M01     3.64               4.9     70.0000
 ==================================================================
+```
+
 Output disimpan ke: .../peringkat.xlsx
 
 ## Anggota Kelompok
